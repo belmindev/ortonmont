@@ -12,7 +12,7 @@
 
     <meta name="keywords" content="Orton Mont, čelične konstrukcije, metalne konstrukcije, sendvič panela, građevinska limarija, krovopokrivačke usluge, montaža hala, Bosna i Hercegovina, Maglaj, Zenica, Doboj, Sarajevo, Tuzla, Banja Luka, Mostar, Bijeljina, Banovići, Bihać, Bileća, Bosanska Krupa, Bosanski Petrovac, Bratunac, Brčko, Breza, Brod, Bugojno, Busovača, Bužim, Cazin, Čapljina, Čelić, Čelinac, Čitluk, Derventa, Doboj Istok, Doboj Jug, Donji Vakuf, Drvar, Foča, Fojnica, Gacko, Glamoč, Goražde, Gornji Vakuf, Gračanica, Gradačac, Gradiška, Grahovo, Grude, Hadžići, Ilidža, Ilijaš, Istočno Sarajevo, Jablanica, Jajce, Jelah, Kakanj, Kalesija, Kiseljak, Ključ, Kneževo, Konjic, Kozarska Dubica, Kupres, Laktaši, Livno, Lukavac, Ljubinje, Ljubuški, Milići, Modriča, Mrkonjić Grad, Neum, Nevesinje, Novi Grad, Novi Travnik, Odžak, Olovo, Orašje, Pale, Posušje, Prijedor, Prnjavor, Rogatica, Sanski Most, Sapna, Sokolac, Srbac, Srebrenica, Srebrenik, Šipovo, Široki Brijeg, Stolac, Tešanj, Teslić, Tomislavgrad, Travnik, Trebinje, Vareš, Velika Kladuša, Višegrad, Visoko, Vitez, Vlasenica, Zavidovići, Zvornik, Živinice, Žepče">    <meta name="author" content="Orton Mont">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#1742a4">
 
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://orton.ba/">
@@ -72,20 +72,23 @@
                 <img src="assets/img/logo.png" alt="Orton Mont Logo">
             </a>
 
-            <nav id="navmenu" class="navmenu">
+            <nav id="navmenu" class="navmenu" aria-label="Glavna navigacija">
 
-                <ul>
+                <ul id="nav-links">
                     <li><a href="#home" class="active">Početna</a></li>
                     <li><a href="#about">O nama</a></li>
                     <li><a href="#services">Usluge</a></li>
                     <li><a href="#lokacije">Lokacije</a></li>
+                    <li><a href="#gallery">Galerija</a></li>
                     <li><a href="#contact">Kontakt</a></li>
                 </ul>
 
                 <button
                     class="hamburger d-xl-none"
                     type="button"
-                    aria-label="Otvori navigaciju">
+                    aria-label="Otvori navigaciju"
+                    aria-controls="nav-links"
+                    aria-expanded="false">
 
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -100,29 +103,20 @@
 
     <main>
 
-        <section id="home" class="home section dark-background">
+        <!-- Section: Home -->
+        <section id="home" class="home section dark-background" aria-labelledby="home-title">
 
             <div class="container">
 
                 <div class="row gy-4 align-items-center">
 
                     <div
-                        class="col-lg-5 order-lg-last home-img"
-                        data-aos="zoom-out"
-                        data-aos-delay="100">
-
-                        <img
-                            src="assets/img/home-img.svg"
-                            class="img-fluid animated"
-                            alt="Orton Mont">
-
-                    </div>
-
-                    <div
-                        class="col-lg-6 d-flex flex-column justify-content-center"
+                        class="col-lg-8 col-xl-7 d-flex flex-column justify-content-center home-copy"
                         data-aos="fade-in">
 
-                        <h1>
+                        <span class="home-eyebrow">Pouzdan partner u gradnji</span>
+
+                        <h1 id="home-title">
                             Profesionalni građevinski radovi i montaža
                         </h1>
 
@@ -135,6 +129,7 @@
                         <div class="d-flex">
                             <a href="#about" class="btn-get-started">
                                 Više o nama
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
                             </a>
                         </div>
 
@@ -146,7 +141,8 @@
 
         </section>
 
-<section id="about" class="about section py-5">
+<!-- Section: About -->
+<section id="about" class="about section py-5" aria-labelledby="about-title">
 
     <div class="container">
 
@@ -172,9 +168,9 @@
 
             <div class="col-lg-6" data-aos="fade-left">
 
-                <span class="about-badge">O nama</span>
+                <span class="section-badge about-badge">O nama</span>
 
-                <h2 class="about-title mb-4">
+                <h2 id="about-title" class="about-title mb-4">
                     Pouzdan partner za čelične konstrukcije i limarske radove
                 </h2>
 
@@ -242,15 +238,16 @@
 
 </section>
 
-<section id="services" class="services section py-5">
+<!-- Section: Services -->
+<section id="services" class="services section py-5" aria-labelledby="services-title">
 
     <div class="container">
 
         <div class="text-center mb-5" data-aos="fade-up">
 
-            <span class="services-badge">Naše usluge</span>
+            <span class="section-badge services-badge">Naše usluge</span>
 
-            <h2 class="services-title mt-3">
+            <h2 id="services-title" class="services-title mt-3">
                 Kompletna rješenja za metalne konstrukcije i industrijsku montažu
             </h2>
 
@@ -265,27 +262,6 @@
         </div>
 
         <div class="swiper init-swiper services-swiper">
-
-            <script type="application/json" class="swiper-config">
-            {
-                "loop": true,
-                "speed": 900,
-                "slidesPerView": 1,
-                "spaceBetween": 30,
-                "grabCursor": true,
-                "pagination": {
-                    "el": ".swiper-pagination",
-                    "clickable": true
-                },
-                "navigation": {
-                    "nextEl": ".swiper-button-next",
-                    "prevEl": ".swiper-button-prev"
-                },
-                "keyboard": {
-                    "enabled": true
-                }
-            }
-            </script>
 
             <div class="swiper-wrapper">
 
@@ -305,6 +281,7 @@
 
                         <div class="service-content">
 
+                            <span class="service-index">01 / Usluge</span>
                             <h3>Metalne i čelične konstrukcije</h3>
 
                             <p>
@@ -345,6 +322,7 @@
 
                         <div class="service-content">
 
+                            <span class="service-index">02 / Usluge</span>
                             <h3>Montaža sendvič panela</h3>
 
                             <p>
@@ -384,6 +362,7 @@
 
                         <div class="service-content">
 
+                            <span class="service-index">03 / Usluge</span>
                             <h3>Krovopokrivački radovi</h3>
 
                             <p>
@@ -422,6 +401,7 @@
 
                         <div class="service-content">
 
+                            <span class="service-index">04 / Usluge</span>
                             <h3>Građevinska limarija</h3>
 
                             <p>
@@ -433,7 +413,7 @@
 
                             <ul>
                                 <li><i class="bi bi-check-circle-fill"></i> Oluci i odvodni sistemi</li>
-                                <li><i class="bi bi-check-circle-fill"></i> Opšavi i završni limarski elements</li>
+                                <li><i class="bi bi-check-circle-fill"></i> Limarski opšavi i završna obrada</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Fasadna i krovna limarija</li>
                                 <li><i class="bi bi-check-circle-fill"></i> Ventilacioni i zaštitni elementi</li>
                             </ul>
@@ -458,16 +438,19 @@
 
 </section>
 
+<!-- Section: Locations -->
 <section id="lokacije" class="services section py-5" aria-labelledby="lokacije-title">
     <div class="container">
         
         <div class="text-center mb-5" data-aos="fade-up">
+            <span class="section-badge">Lokacije u BiH</span>
             <h2 id="lokacije-title" class="fw-bold">Lokacije izvođenja radova</h2>
             <p class="text-muted">Izaberite grad i pogledajte naše projekte montaže čeličnih konstrukcija, sendvič panela i limarskih radova.</p>
             
             <div class="row justify-content-center mt-4">
                 <div class="col-md-5">
-                    <input type="text" id="searchGrad" class="form-control form-control-lg text-center" placeholder="🔍 Pretražite vaš grad...">
+                    <label class="visually-hidden" for="searchGrad">Pretražite lokacije po gradu</label>
+                    <input type="search" id="searchGrad" class="form-control form-control-lg text-center" placeholder="Pretražite vaš grad..." aria-controls="lokacijeGrid" autocomplete="off">
                 </div>
             </div>
         </div>
@@ -981,6 +964,128 @@
     </div>
 </section>
 
+<!-- Section: Project gallery -->
+<section
+    id="gallery"
+    class="gallery section"
+    aria-labelledby="project-gallery-title">
+
+    <div class="container">
+
+        <div class="project-gallery__heading" data-aos="fade-up">
+            <span class="section-badge project-gallery__eyebrow">Galerija</span>
+            <h2 id="project-gallery-title">Dokazi kvaliteta našeg poslovanja</h2>
+            <p>Od čeličnih konstrukcija do završnih detalja — kvalitet je vidljiv u svakom potezu.</p>
+        </div>
+
+        <div
+            class="swiper init-swiper project-gallery__swiper"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Galerija radova Orton Mont"
+            data-aos="fade-up"
+            data-aos-delay="100">
+
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_1.webp" alt="Rad Orton Mont - fotografija 1" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>01 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_2.webp" alt="Rad Orton Mont - fotografija 2" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>02 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_3.webp" alt="Rad Orton Mont - fotografija 3" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>03 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_4.webp" alt="Rad Orton Mont - fotografija 4" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>04 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_5.webp" alt="Rad Orton Mont - fotografija 5" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>05 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_6.webp" alt="Rad Orton Mont - fotografija 6" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>06 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+                <div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 od 7">
+                    <figure class="project-gallery__card">
+                        <img src="assets/img/gallery/gallery_7.webp" alt="Rad Orton Mont - fotografija 7" loading="lazy" decoding="async">
+                        <figcaption class="project-gallery__caption">
+                            <span>07 / Galerija</span>
+                            <h3>Izvedeni radovi</h3>
+                        </figcaption>
+                    </figure>
+                </div>
+
+            </div>
+
+            <div class="project-gallery__controls">
+                <p class="project-gallery__hint"><i class="bi bi-arrows-move" aria-hidden="true"></i> Povucite za pregled</p>
+
+                <div class="project-gallery__status">
+                    <span class="project-gallery__current" data-gallery-current aria-live="polite">01</span>
+                    <div class="project-gallery__progress" role="progressbar" aria-label="Napredak galerije" aria-valuemin="0" aria-valuemax="7" aria-valuenow="1">
+                        <span data-gallery-progress></span>
+                    </div>
+                    <span class="project-gallery__total" data-gallery-total>07</span>
+                </div>
+
+                <div class="project-gallery__navigation">
+                    <button class="project-gallery__arrow project-gallery__prev" type="button" aria-label="Prethodna slika">
+                        <i class="bi bi-arrow-left" aria-hidden="true"></i>
+                    </button>
+                    <button class="project-gallery__arrow project-gallery__next" type="button" aria-label="Sljedeća slika">
+                        <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Section: Why choose us -->
 <section
     id="why-us"
     class="why-us section dark-background"
@@ -1056,12 +1161,15 @@
 
 </section>
 
+<!-- Section: Contact -->
 <section
     id="contact"
     class="contact section"
     aria-labelledby="contact-title">
 
     <div class="container section-title" data-aos="fade-up">
+
+        <span class="section-badge">KONTAKTIRAJTE NAS</span>
 
         <h2 id="contact-title">
             KONTAKT
@@ -1231,6 +1339,7 @@
                     <li><a href="#about">O nama</a></li>
                     <li><a href="#services">Usluge</a></li>
                     <li><a href="#lokacije">Lokacije</a></li>
+                    <li><a href="#gallery">Galerija</a></li>
                     <li><a href="#contact">Kontakt</a></li>
                 </ul>
 

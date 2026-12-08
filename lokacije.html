@@ -5,25 +5,25 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <title>Orton Mont | Montaža Čeličnih Konstrukcija i Sendvič Panela BiH</title>
+    <title>Montaža čeličnih konstrukcija po gradovima | Orton Mont</title>
 
     <meta name="description"
-        content="Orton Mont Maglaj – Profesionalna montaža čeličnih konstrukcija, sendvič panela, građevinska limarija i krovopokrivački radovi širom BiH.">
+        content="Orton Mont izvodi montažu čeličnih konstrukcija, sendvič panela, krovopokrivačke i limarske radove širom Bosne i Hercegovine.">
 
     <meta name="keywords" content="Orton Mont, čelične konstrukcije, metalne konstrukcije, sendvič panela, građevinska limarija, krovopokrivačke usluge, montaža hala, Bosna i Hercegovina, Maglaj, Zenica, Doboj, Sarajevo, Tuzla, Banja Luka, Mostar, Bijeljina, Banovići, Bihać, Bileća, Bosanska Krupa, Bosanski Petrovac, Bratunac, Brčko, Breza, Brod, Bugojno, Busovača, Bužim, Cazin, Čapljina, Čelić, Čelinac, Čitluk, Derventa, Doboj Istok, Doboj Jug, Donji Vakuf, Drvar, Foča, Fojnica, Gacko, Glamoč, Goražde, Gornji Vakuf, Gračanica, Gradačac, Gradiška, Grahovo, Grude, Hadžići, Ilidža, Ilijaš, Istočno Sarajevo, Jablanica, Jajce, Jelah, Kakanj, Kalesija, Kiseljak, Ključ, Kneževo, Konjic, Kozarska Dubica, Kupres, Laktaši, Livno, Lukavac, Ljubinje, Ljubuški, Milići, Modriča, Mrkonjić Grad, Neum, Nevesinje, Novi Grad, Novi Travnik, Odžak, Olovo, Orašje, Pale, Posušje, Prijedor, Prnjavor, Rogatica, Sanski Most, Sapna, Sokolac, Srbac, Srebrenica, Srebrenik, Šipovo, Široki Brijeg, Stolac, Tešanj, Teslić, Tomislavgrad, Travnik, Trebinje, Vareš, Velika Kladuša, Višegrad, Visoko, Vitez, Vlasenica, Zavidovići, Zvornik, Živinice, Žepče">    <meta name="author" content="Orton Mont">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#111111">
+    <meta name="theme-color" content="#1742a4">
 
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://orton.ba/">
-    <meta property="og:title" content="Orton Mont | Montaža Čeličnih Konstrukcija i Sendvič Panela BiH">
-    <meta property="og:description" content="Profesionalna izrada i montaža industrijskih objekata, čeličnih hala, sendvič panela i građevinske limarije. Pouzdan partner u građevini širom Bosne i Hercegovine.">
+    <meta property="og:url" content="https://orton.ba/lokacije.html">
+    <meta property="og:title" content="Montaža čeličnih konstrukcija po gradovima | Orton Mont">
+    <meta property="og:description" content="Orton Mont izvodi montažu čeličnih konstrukcija, sendvič panela, krovopokrivačke i limarske radove širom Bosne i Hercegovine.">
     <meta property="og:image" content="https://orton.ba/assets/img/favicon/apple-touch-icon.png">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://orton.ba/">
-    <meta name="twitter:title" content="Orton Mont | Montaža Čeličnih Konstrukcija i Sendvič Panela BiH">
-    <meta name="twitter:description" content="Profesionalna izrada i montaža čeličnih hala, sendvič panela i limarije širom BiH.">
+    <meta name="twitter:url" content="https://orton.ba/lokacije.html">
+    <meta name="twitter:title" content="Montaža čeličnih konstrukcija po gradovima | Orton Mont">
+    <meta name="twitter:description" content="Orton Mont izvodi montažu čeličnih konstrukcija, sendvič panela, krovopokrivačke i limarske radove širom Bosne i Hercegovine.">
     <meta name="twitter:image" content="https://orton.ba/assets/img/favicon/apple-touch-icon.png">
 
     <!-- Favicons -->
@@ -34,6 +34,7 @@
     <link rel="manifest" href="assets/img/favicon/site.webmanifest">
 
     <meta name="apple-mobile-web-app-title" content="Orton Mont">
+    <link rel="canonical" href="https://orton.ba/lokacije.html">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -67,15 +68,16 @@
             <a href="index.html" class="logo d-flex align-items-center">
                 <img src="assets/img/logo.png" alt="Orton Mont Logo">
             </a>
-            <nav id="navmenu" class="navmenu">
-                <ul>
+            <nav id="navmenu" class="navmenu" aria-label="Glavna navigacija">
+                <ul id="nav-links">
                     <li><a href="index.html#home">Početna</a></li>
                     <li><a href="index.html#about">O nama</a></li>
                     <li><a href="index.html#services">Usluge</a></li>
-                    <li><a href="index.html#lokacije">Lokacije</a></li>
+                    <li><a href="index.html#lokacije" class="active" aria-current="location">Lokacije</a></li>
+                    <li><a href="index.html#gallery">Galerija</a></li>
                     <li><a href="index.html#contact">Kontakt</a></li>
                 </ul>
-                <button class="hamburger d-xl-none" type="button" aria-label="Otvori navigaciju">
+                <button class="hamburger d-xl-none" type="button" aria-label="Otvori navigaciju" aria-controls="nav-links" aria-expanded="false">
                     <span class="bar"></span>
                     <span class="bar"></span>
                     <span class="bar"></span>
@@ -85,26 +87,31 @@
     </header>
 
     <main>
-        <section class="home section dark-background py-5 text-center text-white">
+        <!-- Section: City overview -->
+        <section class="home section dark-background py-5 text-center text-white" aria-labelledby="glavni-naslov">
             <div class="container py-4" data-aos="fade-in">
                 <h1 id="glavni-naslov" class="fw-bold text-capitalize" style="font-size: 2.5rem; color: #ffffff;">Izvođenje radova - Grad</h1>
                 <p class="lead opacity-75 mt-3">Profesionalna montaža čeličnih konstrukcija, sendvič panela i limarski radovi.</p>
             </div>
         </section>
 
-        <section class="about section py-5">
+        <!-- Section: Regional services and quote -->
+        <section class="about section py-5" aria-labelledby="location-about-title">
             <div class="container">
                 <div class="row align-items-center g-5">
                     <div class="col-lg-7" data-aos="fade-right">
                         <span class="about-badge" id="malo-ime-grada">Grad</span>
-                        <h2 class="about-title mb-4" style="color: var(--heading-color);">Naše usluge u regiji <span id="ime-grada-tekst" class="text-capitalize">Grad</span></h2>
+                        <h2 id="location-about-title" class="about-title mb-4" style="color: var(--heading-color);">Naše usluge u regiji <span id="ime-grada-tekst" class="text-capitalize">Grad</span></h2>
                         <p class="about-text" style="color: var(--default-color); font-size: 1.1rem; line-height: 1.8;">
                             Kompanija <strong>Orton Mont</strong> uspješno izvodi radove na teritoriji opštine <span id="ime-grada-lokal" class="text-capitalize">Grad</span> i kompletne regije. Bilo da vam je potrebna brza i sigurna montaža industrijskih objekata, postavljanje krovnih i zidnih sendvič panela ili precizni građevinsko-limarski radovi, naš tim profesionalaca garantuje vrhunski kvalitet i poštovanje dogovorenih rokova.
                         </p>
                         <p class="about-text mb-4" style="color: var(--default-color); font-size: 1.1rem; line-height: 1.8;">
                             Za sve klijente na području lokacije <span id="ime-grada-info" class="text-capitalize">Grad</span> obezbjeđujemo izlazak na teren, stručno tehničko savjetovanje, analizu projekta i izradu detaljne finansijske ponude prilagođene vašim zahtjevima.
                         </p>
-                        <a href="index.html#contact" class="btn-get-started" style="display: inline-block; text-decoration: none;">Zatražite besplatnu ponudu</a>
+                        <a href="index.html#contact" class="location-quote-button">
+                            Zatražite besplatnu ponudu
+                            <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                        </a>
                     </div>
 
                     <div class="col-lg-5" data-aos="fade-left">
@@ -153,6 +160,7 @@
         </section>
     </main>
 
+    <!-- Site footer -->
     <footer id="footer" class="footer dark-background">
         <div class="container footer-top">
             <div class="row gy-4 justify-content-between">
@@ -175,7 +183,7 @@
                         </p>
                     </address>
                     <div class="social-links d-flex mt-4">
-                        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                        <a href="https://www.facebook.com/profile.php?id=61591917160275" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
                             <i class="bi bi-facebook"></i>
                         </a>
                         <a href="https://www.instagram.com/ortonmont/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
@@ -190,6 +198,7 @@
                         <li><a href="index.html#about">O nama</a></li>
                         <li><a href="index.html#services">Usluge</a></li>
                         <li><a href="index.html#lokacije">Lokacije</a></li>
+                        <li><a href="index.html#gallery">Galerija</a></li>
                         <li><a href="index.html#contact">Kontakt</a></li>
                     </ul>
                 </div>
@@ -210,7 +219,7 @@
         </div>
     </footer>
 
-    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Povratak na vrh">
+    <a href="#header" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Povratak na vrh">
         <i class="bi bi-arrow-up-short"></i>
     </a>
 
@@ -221,22 +230,5 @@
     <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
     <script src="assets/js/main.js"></script>
 
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const urlParams = new URLSearchParams(window.location.search);
-            let grad = urlParams.get('grad');
-            if (!grad) {
-                grad = "Bosna i Hercegovina";
-            }
-            let lijepoImeGrada = grad.replace(/-/g, ' ');
-            document.title = `Montaža Čeličnih Konstrukcija - ${lijepoImeGrada.toUpperCase()} | Orton Mont`;
-            document.getElementById("glavni-naslov").innerText = `Izvođenje radova - ${lijepoImeGrada}`;
-            document.getElementById("malo-ime-grada").innerText = lijepoImeGrada;
-            document.getElementById("ime-grada-tekst").innerText = lijepoImeGrada;
-            document.getElementById("ime-grada-lokal").innerText = lijepoImeGrada;
-            document.getElementById("ime-grada-info").innerText = lijepoImeGrada;
-            document.getElementById("ime-grada-desno").innerText = lijepoImeGrada;
-        });
-    </script>
 </body>
 </html>
