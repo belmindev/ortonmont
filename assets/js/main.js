@@ -48,6 +48,19 @@
 
     });
 
+    document.addEventListener("click", event => {
+
+      if (
+        hamburger.classList.contains("active") &&
+        event.target instanceof Node &&
+        !hamburger.contains(event.target) &&
+        !navMenu.contains(event.target)
+      ) {
+        setMobileNavOpen(false);
+      }
+
+    });
+
     document.querySelectorAll(".navmenu a").forEach(link => {
 
       link.addEventListener("click", () => {
@@ -299,6 +312,8 @@
   const navLinks = document.querySelectorAll(".navmenu a");
 
   function navmenuScrollspy() {
+
+    if (!document.querySelector("#lokacije")) return;
 
     const position = window.scrollY + 180;
 
