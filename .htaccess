@@ -1,0 +1,6 @@
+RewriteEngine On
+
+RewriteRule ^index\.html$ / [R=301,L]
+
+RewriteCond %{QUERY_STRING} ^grad=([^&]+)$ [NC]
+RewriteRule ^lokacije\.html$ /lokacije/%1/? [R=301,L,NE]

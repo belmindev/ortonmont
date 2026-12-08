@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="/">
+
+    <title>{{TITLE}}</title>
+
+    <meta name="description"
+        content="{{DESCRIPTION}}">
+
+    <meta name="author" content="Orton Mont">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#1742a4">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{CANONICAL}}">
+    <meta property="og:title" content="{{TITLE}}">
+    <meta property="og:description" content="{{DESCRIPTION}}">
+    <meta property="og:image" content="https://orton.ba/assets/img/favicon/apple-touch-icon.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="{{CANONICAL}}">
+    <meta name="twitter:title" content="{{TITLE}}">
+    <meta name="twitter:description" content="{{DESCRIPTION}}">
+    <meta name="twitter:image" content="https://orton.ba/assets/img/favicon/apple-touch-icon.png">
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon/favicon.svg">
+    <link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon/favicon-96x96.png">
+    <link rel="shortcut icon" href="assets/img/favicon/favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-touch-icon.png">
+    <link rel="manifest" href="assets/img/favicon/site.webmanifest">
+
+    <meta name="apple-mobile-web-app-title" content="Orton Mont">
+    <link rel="canonical" href="{{CANONICAL}}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css">
+    <link rel="stylesheet" href="assets/vendor/aos/aos.css">
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES2YYWYQ6B"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-ES2YYWYQ6B');
+    </script>
+
+</head>
+<body class="index-page">
+
+    <header id="header" class="header sticky-top">
+        <div class="container-xl d-flex align-items-center justify-content-between position-relative">
+            <a href="/" class="logo d-flex align-items-center">
+                <img src="assets/img/logo.png" alt="Orton Mont Logo">
+            </a>
+            <nav id="navmenu" class="navmenu" aria-label="Glavna navigacija">
+                <ul id="nav-links">
+                    <li><a href="/#home">Početna</a></li>
+                    <li><a href="/#about">O nama</a></li>
+                    <li><a href="/#services">Usluge</a></li>
+                    <li><a href="/#lokacije" class="active" aria-current="location">Lokacije</a></li>
+                    <li><a href="/#gallery">Galerija</a></li>
+                    <li><a href="/#contact">Kontakt</a></li>
+                </ul>
+                <button class="hamburger d-xl-none" type="button" aria-label="Otvori navigaciju" aria-controls="nav-links" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section: City overview -->
+        <section id="home" class="home section" aria-labelledby="glavni-naslov">
+            <div class="container">
+                <div class="row gy-4 align-items-center">
+                    <div class="col-lg-8 col-xl-7 d-flex flex-column justify-content-center home-copy" data-aos="fade-in">
+                        <span class="home-eyebrow">Područje izvođenja radova</span>
+                        <div class="home-message">
+                            <h1 id="glavni-naslov">{{H1}}</h1>
+                            <p>{{INTRO}}</p>
+                        </div>
+                        <div class="d-flex">
+                            <a href="/#contact" class="btn-get-started">
+                                Zatražite besplatnu ponudu
+                                <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        {{LOCAL_CONTENT}}
+    </main>
+
+    <!-- Site footer -->
+    <footer id="footer" class="footer dark-background">
+        <div class="container footer-top">
+            <div class="row gy-3 justify-content-between">
+                <div class="col-lg-4 col-md-12 footer-about">
+                    <a href="/" class="logo d-flex align-items-center justify-content-lg-start justify-content-center">
+                        <span class="sitename">ORTON MONT.</span>
+                    </a>
+                    <address class="footer-contact">
+                        <p>
+                            <strong>Adresa:</strong>
+                            <span>Bočinja bb, Maglaj</span>
+                        </p>
+                        <p>
+                            <strong>Telefon:</strong>
+                            <a href="tel:+387644091533">+387 64 409 1533</a>
+                        </p>
+                        <p>
+                            <strong>Email:</strong>
+                            <a href="mailto:info@orton.ba">info@orton.ba</a>
+                        </p>
+                    </address>
+                    <div class="social-links d-flex">
+                        <a href="https://www.facebook.com/profile.php?id=61591917160275" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/ortonmont/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 footer-links">
+                    <h4>Pogledajte više</h4>
+                    <ul>
+                        <li><a href="/#home">Početna</a></li>
+                        <li><a href="/#about">O nama</a></li>
+                        <li><a href="/#services">Usluge</a></li>
+                        <li><a href="/#lokacije">Lokacije</a></li>
+                        <li><a href="/#gallery">Galerija</a></li>
+                        <li><a href="/#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 footer-links">
+                    <h4>Naše usluge</h4>
+                    <ul>
+                        <li><a href="/#services">Metalne i čelične konstrukcije</a></li>
+                        <li><a href="/#services">Montaža sendvič panela</a></li>
+                        <li><a href="/#services">Krovopokrivački radovi</a></li>
+                        <li><a href="/#services">Građevinska limarija</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="container copyright text-center">
+            <p>© <span>2026.</span> <strong class="px-1 sitename">Orton Mont.</strong> <span>Sva prava zadržana.</span></p>
+            <div class="credits">Developed by <a href="https://instagram.com/kruletovo" target="_blank" rel="noopener noreferrer">Belmin</a></div>
+        </div>
+    </footer>
+
+    <a href="#header" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Povratak na vrh">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>

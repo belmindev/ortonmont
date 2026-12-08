@@ -16,6 +16,20 @@ krovopokrivačkim radovima i građevinskom limarijom u Bosni i Hercegovini.
 - Krovopokrivački radovi
 - Građevinska limarija
 
+## Statička izgradnja
+
+Za generisanje stranica lokacija, kartica gradova na početnoj stranici i `sitemap.xml`
+potreban je Node.js. Pokrenite iz korijena projekta:
+
+```sh
+node build.js
+```
+
+Lokacije i njihovi SEO opisi nalaze se u `data/gradovi.json`, a šablon stranica u
+`templates/lokacija.template.html`. Skripta generiše po jednu stranicu za svaki zapis
+u `lokacije/<slug>/index.html`. `.htaccess` pravila zahtijevaju Apache hosting s
+uključenim `mod_rewrite`.
+
 ## Kontakt
 
 - **Adresa:** Bočinja bb, Maglaj
